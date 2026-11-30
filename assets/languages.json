@@ -3,30 +3,30 @@
   "scope": "Owned public non-fork repositories, including archived repositories; profile repository excluded.",
   "metric": "GitHub Linguist language bytes on each repository's default branch",
   "deduplication": "Each repository ID once; copied code across distinct repositories is not deduplicated.",
-  "total_bytes": 80373732,
-  "repository_count": 52,
-  "repositories_with_code": 52,
+  "total_bytes": 82119311,
+  "repository_count": 53,
+  "repositories_with_code": 53,
   "languages": {
-    "C++": 60511856,
-    "Python": 8936312,
-    "CMake": 4117109,
+    "C++": 62153515,
+    "Python": 8965582,
+    "CMake": 4157249,
     "QML": 2837656,
-    "Objective-C++": 884045,
-    "Swift": 788227,
+    "Objective-C++": 905830,
+    "Swift": 797928,
     "PowerShell": 539983,
     "Shell": 297432,
     "TypeScript": 293395,
     "C#": 193672,
     "Makefile": 183596,
     "Java": 165806,
-    "C": 150606,
+    "C": 151791,
     "Rust": 148976,
     "Svelte": 110905,
     "JavaScript": 74988,
     "CSS": 74459,
     "HTML": 33069,
+    "Objective-C": 11897,
     "TSQL": 10267,
-    "Objective-C": 10058,
     "GLSL": 6033,
     "Ruby": 2227,
     "SystemVerilog": 1853,
@@ -81,6 +81,21 @@
         "PowerShell": 193263,
         "Python": 233484,
         "Shell": 4685
+      }
+    },
+    {
+      "id": 1477439815,
+      "name": "iisacc-Justmoong/Daymark",
+      "archived": true,
+      "default_branch": "main",
+      "languages": {
+        "C": 1185,
+        "C++": 1641659,
+        "CMake": 40140,
+        "Objective-C": 1839,
+        "Objective-C++": 21785,
+        "Python": 29270,
+        "Swift": 9701
       }
     },
     {
@@ -729,5 +744,5 @@
       }
     }
   ],
-  "updated_at": "2026-11-29T12:28:37+00:00"
+  "updated_at": "2026-11-30T14:19:32+00:00"
 }
