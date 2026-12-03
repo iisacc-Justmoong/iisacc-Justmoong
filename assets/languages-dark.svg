@@ -7,14 +7,14 @@
 <text x="32" y="66" fill="#9198a1" font-size="13">Public repositories · code size</text>
 <defs><clipPath id="bar"><rect x="32" y="86" width="584" height="16" rx="5"/></clipPath></defs>
 <g clip-path="url(#bar)">
-<rect x="32.000000" y="86" width="442.148938" height="16" fill="#f34b7d"/>
-<rect x="474.148938" y="86" width="63.718077" height="16" fill="#3572A5"/>
-<rect x="537.867015" y="86" width="29.538663" height="16" fill="#DA3434"/>
-<rect x="567.405679" y="86" width="20.006936" height="16" fill="#44a51c"/>
-<rect x="587.412615" y="86" width="6.663275" height="16" fill="#6866fb"/>
-<rect x="594.075890" y="86" width="5.634624" height="16" fill="#F05138"/>
-<rect x="599.710514" y="86" width="3.813127" height="16" fill="#012456"/>
-<rect x="603.523641" y="86" width="12.476359" height="16" fill="#8b949e"/>
+<rect x="32.000000" y="86" width="442.137687" height="16" fill="#f34b7d"/>
+<rect x="474.137687" y="86" width="63.738703" height="16" fill="#3572A5"/>
+<rect x="537.876390" y="86" width="29.535119" height="16" fill="#DA3434"/>
+<rect x="567.411509" y="86" width="20.004536" height="16" fill="#44a51c"/>
+<rect x="587.416045" y="86" width="6.662476" height="16" fill="#6866fb"/>
+<rect x="594.078521" y="86" width="5.633948" height="16" fill="#F05138"/>
+<rect x="599.712468" y="86" width="3.812670" height="16" fill="#012456"/>
+<rect x="603.525138" y="86" width="12.474862" height="16" fill="#8b949e"/>
 </g>
 <circle cx="37" cy="128" r="5" fill="#f34b7d" stroke="#9198a1" stroke-width="0.5"/>
 <text x="51" y="133" fill="#f0f6fc" font-size="15" font-weight="600">C++ <tspan fill="#9198a1" font-weight="400">75.7%</tspan></text>
@@ -32,5 +32,5 @@
 <text x="51" y="223" fill="#f0f6fc" font-size="15" font-weight="600">PowerShell <tspan fill="#9198a1" font-weight="400">0.7%</tspan></text>
 <circle cx="329" cy="218" r="5" fill="#8b949e" stroke="#9198a1" stroke-width="0.5"/>
 <text x="343" y="223" fill="#f0f6fc" font-size="15" font-weight="600">Other <tspan fill="#9198a1" font-weight="400">2.1%</tspan></text>
-<text x="32" y="256" fill="#9198a1" font-size="12">53 repositories · 25 languages · updated 2026-12-01</text>
+<text x="32" y="256" fill="#9198a1" font-size="12">53 repositories · 25 languages · updated 2026-12-03</text>
 </g></svg>
