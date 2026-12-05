@@ -3,23 +3,23 @@
   "scope": "Owned public non-fork repositories, including archived repositories; profile repository excluded.",
   "metric": "GitHub Linguist language bytes on each repository's default branch",
   "deduplication": "Each repository ID once; copied code across distinct repositories is not deduplicated.",
-  "total_bytes": 85502963,
-  "repository_count": 53,
-  "repositories_with_code": 53,
+  "total_bytes": 86137826,
+  "repository_count": 56,
+  "repositories_with_code": 56,
   "languages": {
-    "C++": 65048550,
-    "Python": 9106679,
-    "CMake": 4278621,
+    "C++": 65407681,
+    "Python": 9325979,
+    "CMake": 4319199,
     "QML": 2833214,
     "Objective-C++": 943597,
     "Swift": 797928,
     "PowerShell": 539983,
-    "Shell": 314139,
+    "Shell": 318542,
     "TypeScript": 293395,
     "C#": 193672,
     "Svelte": 187567,
+    "C": 187197,
     "Makefile": 183596,
-    "C": 175746,
     "Java": 165806,
     "Rust": 148976,
     "CSS": 122021,
@@ -191,6 +191,19 @@
       }
     },
     {
+      "id": 1483220553,
+      "name": "iisacc-Justmoong/iiComputerUse",
+      "archived": false,
+      "default_branch": "main",
+      "languages": {
+        "C": 3307,
+        "C++": 56606,
+        "CMake": 6282,
+        "Python": 10206,
+        "Shell": 321
+      }
+    },
+    {
       "id": 1357869094,
       "name": "iisacc-Justmoong/iiCSMIDI",
       "archived": false,
@@ -262,7 +275,7 @@
       "default_branch": "main",
       "languages": {
         "C": 3323,
-        "C++": 1564161,
+        "C++": 1564401,
         "CMake": 34769,
         "Python": 34559
       }
@@ -344,7 +357,7 @@
       "default_branch": "main",
       "languages": {
         "C": 9669,
-        "C++": 3490028,
+        "C++": 3491804,
         "CMake": 140727,
         "Python": 561440,
         "QML": 12697,
@@ -358,8 +371,8 @@
       "default_branch": "main",
       "languages": {
         "C": 320,
-        "C++": 666639,
-        "CMake": 36437,
+        "C++": 666908,
+        "CMake": 37954,
         "Python": 10281,
         "Shell": 1363
       }
@@ -391,14 +404,39 @@
       }
     },
     {
+      "id": 1483220862,
+      "name": "iisacc-Justmoong/iiProjectManager",
+      "archived": false,
+      "default_branch": "main",
+      "languages": {
+        "C++": 151077,
+        "CMake": 22448,
+        "Python": 7607,
+        "Shell": 1189
+      }
+    },
+    {
+      "id": 1483221288,
+      "name": "iisacc-Justmoong/iiResource",
+      "archived": false,
+      "default_branch": "main",
+      "languages": {
+        "C": 8144,
+        "C++": 85808,
+        "CMake": 7954,
+        "Python": 38794,
+        "Shell": 1387
+      }
+    },
+    {
       "id": 1422068358,
       "name": "iisacc-Justmoong/iiSDKBuilder",
       "archived": false,
       "default_branch": "main",
       "languages": {
         "C": 729,
-        "C++": 458260,
-        "CMake": 107552,
+        "C++": 464045,
+        "CMake": 107804,
         "Python": 151487,
         "Shell": 628,
         "SystemVerilog": 1853
@@ -485,11 +523,11 @@
       "languages": {
         "Batchfile": 581,
         "C": 93,
-        "C++": 403817,
-        "CMake": 33619,
+        "C++": 459627,
+        "CMake": 35221,
         "Dockerfile": 621,
-        "Python": 404525,
-        "Shell": 8443
+        "Python": 565888,
+        "Shell": 9949
       }
     },
     {
@@ -499,9 +537,9 @@
       "default_branch": "main",
       "languages": {
         "C": 6330,
-        "C++": 364032,
-        "CMake": 41171,
-        "Python": 67015,
+        "C++": 365792,
+        "CMake": 41694,
+        "Python": 68345,
         "Shell": 1095
       }
     },
@@ -747,5 +785,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-04T04:45:19+00:00"
+  "updated_at": "2026-12-05T12:32:33+00:00"
 }
