@@ -3,35 +3,43 @@
   "scope": "Owned public non-fork repositories, including archived repositories; profile repository excluded.",
   "metric": "GitHub Linguist language bytes on each repository's default branch",
   "deduplication": "Each repository ID once; copied code across distinct repositories is not deduplicated.",
-  "total_bytes": 86137826,
+  "total_bytes": 131311401,
   "repository_count": 56,
   "repositories_with_code": 56,
   "languages": {
-    "C++": 65407681,
-    "Python": 9325979,
-    "CMake": 4319199,
-    "QML": 2833214,
+    "C++": 98571185,
+    "C": 11005559,
+    "Python": 9671075,
+    "CMake": 4471990,
+    "QML": 2813925,
     "Objective-C++": 943597,
     "Swift": 797928,
-    "PowerShell": 539983,
-    "Shell": 318542,
+    "PowerShell": 542957,
+    "Shell": 432039,
+    "Makefile": 327366,
     "TypeScript": 293395,
     "C#": 193672,
     "Svelte": 187567,
-    "C": 187197,
-    "Makefile": 183596,
     "Java": 165806,
+    "Perl": 164749,
     "Rust": 148976,
-    "CSS": 122021,
+    "HTML": 142221,
+    "CSS": 129327,
     "JavaScript": 102284,
-    "HTML": 33341,
+    "Roff": 63261,
+    "M4": 61714,
+    "Starlark": 30740,
     "Objective-C": 12266,
     "TSQL": 10267,
+    "Batchfile": 9779,
     "GLSL": 6033,
+    "BitBake": 2703,
+    "sed": 2228,
     "Ruby": 2227,
     "SystemVerilog": 1853,
-    "Dockerfile": 621,
-    "Batchfile": 581
+    "XSLT": 1282,
+    "Emacs Lisp": 809,
+    "Dockerfile": 621
   },
   "repositories": [
     {
@@ -76,11 +84,12 @@
       "archived": false,
       "default_branch": "main",
       "languages": {
-        "C++": 3254359,
-        "CMake": 148732,
-        "PowerShell": 193263,
-        "Python": 233484,
-        "Shell": 4685
+        "C": 34,
+        "C++": 5511616,
+        "CMake": 280701,
+        "PowerShell": 193340,
+        "Python": 440053,
+        "Shell": 4756
       }
     },
     {
@@ -275,9 +284,9 @@
       "default_branch": "main",
       "languages": {
         "C": 3323,
-        "C++": 1564401,
-        "CMake": 34769,
-        "Python": 34559
+        "C++": 1577055,
+        "CMake": 35592,
+        "Python": 36207
       }
     },
     {
@@ -421,10 +430,10 @@
       "archived": false,
       "default_branch": "main",
       "languages": {
-        "C": 8144,
-        "C++": 85808,
-        "CMake": 7954,
-        "Python": 38794,
+        "C": 8809,
+        "C++": 98403,
+        "CMake": 8995,
+        "Python": 42685,
         "Shell": 1387
       }
     },
@@ -536,10 +545,10 @@
       "archived": false,
       "default_branch": "main",
       "languages": {
-        "C": 6330,
-        "C++": 365792,
-        "CMake": 41694,
-        "Python": 68345,
+        "C": 6456,
+        "C++": 438220,
+        "CMake": 47814,
+        "Python": 73740,
         "Shell": 1095
       }
     },
@@ -669,15 +678,27 @@
       "archived": false,
       "default_branch": "main",
       "languages": {
-        "C": 45715,
-        "C++": 3642402,
-        "CMake": 256450,
+        "Batchfile": 9198,
+        "BitBake": 2703,
+        "C": 10863039,
+        "C++": 34406417,
+        "CMake": 256931,
+        "CSS": 7306,
+        "Emacs Lisp": 809,
+        "HTML": 108880,
+        "M4": 61714,
+        "Makefile": 143770,
         "Objective-C++": 11130,
-        "PowerShell": 15030,
-        "Python": 607312,
+        "Perl": 164749,
+        "PowerShell": 17927,
+        "Python": 723906,
+        "Roff": 63261,
         "Rust": 5097,
-        "Shell": 16163,
-        "TypeScript": 825
+        "Shell": 129589,
+        "Starlark": 30740,
+        "TypeScript": 825,
+        "XSLT": 1282,
+        "sed": 2228
       }
     },
     {
@@ -686,14 +707,14 @@
       "archived": false,
       "default_branch": "master",
       "languages": {
-        "C": 14316,
-        "C++": 4074408,
-        "CMake": 253835,
+        "C": 14529,
+        "C++": 4118963,
+        "CMake": 266192,
         "Java": 49332,
         "Objective-C": 216,
         "Objective-C++": 97319,
-        "Python": 272293,
-        "QML": 545281,
+        "Python": 283292,
+        "QML": 525992,
         "Swift": 27964
       }
     },
@@ -785,5 +806,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-05T12:32:33+00:00"
+  "updated_at": "2026-12-06T12:31:23+00:00"
 }
