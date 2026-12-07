@@ -3,14 +3,14 @@
   "scope": "Owned public non-fork repositories, including archived repositories; profile repository excluded.",
   "metric": "GitHub Linguist language bytes on each repository's default branch",
   "deduplication": "Each repository ID once; copied code across distinct repositories is not deduplicated.",
-  "total_bytes": 131311401,
+  "total_bytes": 133701051,
   "repository_count": 56,
   "repositories_with_code": 56,
   "languages": {
-    "C++": 98571185,
-    "C": 11005559,
-    "Python": 9671075,
-    "CMake": 4471990,
+    "C++": 100705506,
+    "C": 11014451,
+    "Python": 9860397,
+    "CMake": 4529105,
     "QML": 2813925,
     "Objective-C++": 943597,
     "Swift": 797928,
@@ -85,10 +85,10 @@
       "default_branch": "main",
       "languages": {
         "C": 34,
-        "C++": 5511616,
-        "CMake": 280701,
+        "C++": 7516337,
+        "CMake": 329448,
         "PowerShell": 193340,
-        "Python": 440053,
+        "Python": 588635,
         "Shell": 4756
       }
     },
@@ -680,9 +680,9 @@
       "languages": {
         "Batchfile": 9198,
         "BitBake": 2703,
-        "C": 10863039,
-        "C++": 34406417,
-        "CMake": 256931,
+        "C": 10870852,
+        "C++": 34491892,
+        "CMake": 258651,
         "CSS": 7306,
         "Emacs Lisp": 809,
         "HTML": 108880,
@@ -691,7 +691,7 @@
         "Objective-C++": 11130,
         "Perl": 164749,
         "PowerShell": 17927,
-        "Python": 723906,
+        "Python": 754228,
         "Roff": 63261,
         "Rust": 5097,
         "Shell": 129589,
@@ -707,13 +707,13 @@
       "archived": false,
       "default_branch": "master",
       "languages": {
-        "C": 14529,
-        "C++": 4118963,
-        "CMake": 266192,
+        "C": 15608,
+        "C++": 4162240,
+        "CMake": 270429,
         "Java": 49332,
         "Objective-C": 216,
         "Objective-C++": 97319,
-        "Python": 283292,
+        "Python": 291646,
         "QML": 525992,
         "Swift": 27964
       }
@@ -747,9 +747,9 @@
       "archived": false,
       "default_branch": "main",
       "languages": {
-        "C++": 246,
-        "CMake": 7763,
-        "Python": 30444
+        "C++": 1094,
+        "CMake": 10174,
+        "Python": 32508
       }
     },
     {
@@ -806,5 +806,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-06T12:31:23+00:00"
+  "updated_at": "2026-12-07T14:07:04+00:00"
 }
