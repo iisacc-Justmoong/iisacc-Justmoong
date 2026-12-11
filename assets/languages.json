@@ -3,19 +3,19 @@
   "scope": "Owned public non-fork repositories, including archived repositories; profile repository excluded.",
   "metric": "GitHub Linguist language bytes on each repository's default branch",
   "deduplication": "Each repository ID once; copied code across distinct repositories is not deduplicated.",
-  "total_bytes": 134903862,
+  "total_bytes": 135399391,
   "repository_count": 56,
   "repositories_with_code": 56,
   "languages": {
-    "C++": 101735800,
+    "C++": 102166983,
     "C": 11016903,
-    "Python": 9945572,
-    "CMake": 4600525,
+    "Python": 9972070,
+    "CMake": 4620738,
     "QML": 2814053,
-    "Objective-C++": 956939,
+    "Objective-C++": 974534,
     "Swift": 797928,
     "PowerShell": 542957,
-    "Shell": 432039,
+    "Shell": 432079,
     "Makefile": 327366,
     "TypeScript": 293395,
     "C#": 193672,
@@ -85,11 +85,11 @@
       "default_branch": "main",
       "languages": {
         "C": 34,
-        "C++": 7845731,
-        "CMake": 362841,
+        "C++": 8027482,
+        "CMake": 374321,
         "PowerShell": 193340,
-        "Python": 635831,
-        "Shell": 4756
+        "Python": 657902,
+        "Shell": 4796
       }
     },
     {
@@ -124,8 +124,8 @@
       "default_branch": "master",
       "languages": {
         "C": 2853,
-        "C++": 5274563,
-        "CMake": 191191,
+        "C++": 5352030,
+        "CMake": 191268,
         "Java": 5034,
         "JavaScript": 18822,
         "Makefile": 183596,
@@ -641,7 +641,7 @@
       "default_branch": "main",
       "languages": {
         "C": 16234,
-        "C++": 6089620,
+        "C++": 6093060,
         "CMake": 512807,
         "CSS": 47562,
         "HTML": 1349,
@@ -709,12 +709,12 @@
       "default_branch": "master",
       "languages": {
         "C": 16149,
-        "C++": 4603545,
-        "CMake": 293129,
+        "C++": 4772070,
+        "CMake": 301785,
         "Java": 49332,
         "Objective-C": 216,
-        "Objective-C++": 110597,
-        "Python": 296242,
+        "Objective-C++": 128192,
+        "Python": 300669,
         "QML": 526120,
         "Swift": 27964
       }
@@ -807,5 +807,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-10T18:50:59+00:00"
+  "updated_at": "2026-12-11T20:02:08+00:00"
 }
