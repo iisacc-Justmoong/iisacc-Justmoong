@@ -3,16 +3,16 @@
   "scope": "Owned public non-fork repositories, including archived repositories; profile repository excluded.",
   "metric": "GitHub Linguist language bytes on each repository's default branch",
   "deduplication": "Each repository ID once; copied code across distinct repositories is not deduplicated.",
-  "total_bytes": 138437630,
+  "total_bytes": 139035950,
   "repository_count": 56,
   "repositories_with_code": 56,
   "languages": {
-    "C++": 104766045,
-    "C": 11069938,
-    "Python": 10246513,
-    "CMake": 4642198,
+    "C++": 105264423,
+    "C": 11072934,
+    "Python": 10281387,
+    "CMake": 4695131,
     "QML": 2814053,
-    "Objective-C++": 1028962,
+    "Objective-C++": 1037915,
     "Swift": 798287,
     "PowerShell": 545998,
     "Shell": 432131,
@@ -29,7 +29,7 @@
     "Roff": 63261,
     "M4": 61714,
     "Starlark": 30740,
-    "Objective-C": 12377,
+    "Objective-C": 12563,
     "TSQL": 10267,
     "Batchfile": 9779,
     "GLSL": 6033,
@@ -85,10 +85,10 @@
       "default_branch": "main",
       "languages": {
         "C": 34,
-        "C++": 8027482,
-        "CMake": 375296,
+        "C++": 8061621,
+        "CMake": 379870,
         "PowerShell": 193860,
-        "Python": 662652,
+        "Python": 666132,
         "Shell": 4796
       }
     },
@@ -123,15 +123,15 @@
       "archived": false,
       "default_branch": "master",
       "languages": {
-        "C": 2853,
-        "C++": 5699030,
-        "CMake": 191268,
+        "C": 3025,
+        "C++": 5834611,
+        "CMake": 201835,
         "HTML": 774,
         "Java": 5034,
         "JavaScript": 18822,
         "Makefile": 183596,
         "Objective-C++": 70175,
-        "Python": 253577,
+        "Python": 269863,
         "Shell": 5304
       }
     },
@@ -257,11 +257,11 @@
       "default_branch": "master",
       "languages": {
         "C": 6220,
-        "C++": 1213579,
-        "CMake": 98985,
+        "C++": 1256772,
+        "CMake": 103606,
         "Java": 12735,
         "Objective-C++": 7809,
-        "Python": 125643,
+        "Python": 127627,
         "Shell": 3830,
         "Swift": 21533
       }
@@ -298,13 +298,13 @@
       "default_branch": "main",
       "languages": {
         "C": 10031,
-        "C++": 6092480,
-        "CMake": 193661,
+        "C++": 6101161,
+        "CMake": 195714,
         "GLSL": 6033,
         "Java": 42771,
         "JavaScript": 34853,
-        "Objective-C": 6887,
-        "Objective-C++": 449004,
+        "Objective-C": 7073,
+        "Objective-C++": 457957,
         "Python": 131840,
         "Shell": 654
       }
@@ -395,8 +395,8 @@
       "default_branch": "master",
       "languages": {
         "C": 24160,
-        "C++": 1297730,
-        "CMake": 52763,
+        "C++": 1299784,
+        "CMake": 56460,
         "Python": 49867
       }
     },
@@ -421,8 +421,8 @@
       "archived": false,
       "default_branch": "main",
       "languages": {
-        "C++": 151273,
-        "CMake": 24830,
+        "C++": 154190,
+        "CMake": 24850,
         "Python": 7794,
         "Shell": 1189
       }
@@ -474,10 +474,10 @@
       "archived": false,
       "default_branch": "master",
       "languages": {
-        "C": 45680,
-        "C++": 5626242,
-        "CMake": 240824,
-        "Python": 277688,
+        "C": 46352,
+        "C++": 5679832,
+        "CMake": 249747,
+        "Python": 282352,
         "QML": 57,
         "Shell": 11761
       }
@@ -503,11 +503,11 @@
       "default_branch": "master",
       "languages": {
         "C": 3567,
-        "C++": 1574004,
-        "CMake": 107155,
+        "C++": 1602663,
+        "CMake": 108966,
         "Java": 56967,
         "Objective-C++": 31535,
-        "Python": 169045,
+        "Python": 169847,
         "Shell": 1818,
         "Swift": 274871
       }
@@ -643,12 +643,12 @@
       "default_branch": "main",
       "languages": {
         "C": 16234,
-        "C++": 6093533,
-        "CMake": 512807,
+        "C++": 6098273,
+        "CMake": 513763,
         "CSS": 47562,
         "HTML": 1349,
         "JavaScript": 27607,
-        "Python": 609419,
+        "Python": 615948,
         "QML": 879,
         "Shell": 628,
         "Svelte": 76662
@@ -710,13 +710,13 @@
       "archived": false,
       "default_branch": "master",
       "languages": {
-        "C": 16149,
-        "C++": 4882084,
-        "CMake": 308659,
+        "C": 18301,
+        "C++": 5066908,
+        "CMake": 324370,
         "Java": 49332,
         "Objective-C": 216,
         "Objective-C++": 138371,
-        "Python": 313490,
+        "Python": 314619,
         "QML": 526120,
         "Swift": 27964
       }
@@ -808,5 +808,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-12T18:52:17+00:00"
+  "updated_at": "2026-12-13T18:20:56+00:00"
 }
