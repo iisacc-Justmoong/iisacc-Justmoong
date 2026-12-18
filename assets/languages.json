@@ -3,14 +3,14 @@
   "scope": "Owned public non-fork repositories, including archived repositories; profile repository excluded.",
   "metric": "GitHub Linguist language bytes on each repository's default branch",
   "deduplication": "Each repository ID once; copied code across distinct repositories is not deduplicated.",
-  "total_bytes": 139478726,
+  "total_bytes": 139539163,
   "repository_count": 56,
   "repositories_with_code": 56,
   "languages": {
-    "C++": 105626594,
+    "C++": 105630272,
     "C": 11074198,
-    "Python": 10325839,
-    "CMake": 4726532,
+    "Python": 10377111,
+    "CMake": 4732019,
     "QML": 2814053,
     "Objective-C++": 1041403,
     "Swift": 798287,
@@ -711,12 +711,12 @@
       "default_branch": "master",
       "languages": {
         "C": 19565,
-        "C++": 5296129,
-        "CMake": 351883,
+        "C++": 5299807,
+        "CMake": 357370,
         "Java": 49332,
         "Objective-C": 216,
         "Objective-C++": 141859,
-        "Python": 359071,
+        "Python": 410343,
         "QML": 526120,
         "Swift": 27964
       }
@@ -808,5 +808,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-16T14:47:53+00:00"
+  "updated_at": "2026-12-18T09:59:28+00:00"
 }
