@@ -3,16 +3,16 @@
   "scope": "Owned public non-fork repositories, including archived repositories; profile repository excluded.",
   "metric": "GitHub Linguist language bytes on each repository's default branch",
   "deduplication": "Each repository ID once; copied code across distinct repositories is not deduplicated.",
-  "total_bytes": 143338142,
+  "total_bytes": 143601238,
   "repository_count": 56,
   "repositories_with_code": 56,
   "languages": {
-    "C++": 108941422,
+    "C++": 109128735,
     "C": 11077968,
-    "Python": 10696953,
-    "CMake": 4879137,
+    "Python": 10757142,
+    "CMake": 4898103,
     "QML": 2814053,
-    "Objective-C++": 1038594,
+    "Objective-C++": 1035216,
     "Swift": 798287,
     "PowerShell": 545998,
     "Shell": 447549,
@@ -29,7 +29,7 @@
     "Roff": 63261,
     "M4": 61714,
     "Starlark": 30740,
-    "Objective-C": 12563,
+    "Objective-C": 12569,
     "TSQL": 10267,
     "Batchfile": 9779,
     "GLSL": 6033,
@@ -85,8 +85,8 @@
       "default_branch": "main",
       "languages": {
         "C": 34,
-        "C++": 10068945,
-        "CMake": 462481,
+        "C++": 10108298,
+        "CMake": 462844,
         "JavaScript": 4490,
         "PowerShell": 193860,
         "Python": 834670,
@@ -196,9 +196,9 @@
       "archived": false,
       "default_branch": "main",
       "languages": {
-        "C++": 147922,
-        "CMake": 16896,
-        "Python": 11083
+        "C++": 158067,
+        "CMake": 15559,
+        "Python": 11870
       }
     },
     {
@@ -287,9 +287,9 @@
       "default_branch": "main",
       "languages": {
         "C": 3370,
-        "C++": 1602973,
-        "CMake": 36915,
-        "Python": 40658
+        "C++": 1613520,
+        "CMake": 37196,
+        "Python": 41330
       }
     },
     {
@@ -299,13 +299,13 @@
       "default_branch": "main",
       "languages": {
         "C": 10031,
-        "C++": 6101161,
-        "CMake": 195714,
+        "C++": 6156357,
+        "CMake": 197977,
         "GLSL": 6033,
         "Java": 42771,
         "JavaScript": 34853,
-        "Objective-C": 7073,
-        "Objective-C++": 457957,
+        "Objective-C": 7079,
+        "Objective-C++": 449836,
         "Python": 131840,
         "Shell": 654
       }
@@ -341,10 +341,10 @@
       "default_branch": "master",
       "languages": {
         "C": 534,
-        "C++": 1625137,
-        "CMake": 178230,
+        "C++": 1695094,
+        "CMake": 180537,
         "Objective-C++": 20779,
-        "Python": 3843751,
+        "Python": 3876545,
         "Shell": 7012
       }
     },
@@ -408,11 +408,11 @@
       "default_branch": "main",
       "languages": {
         "C": 8057,
-        "C++": 472262,
-        "CMake": 62643,
+        "C++": 473569,
+        "CMake": 63423,
         "Java": 31785,
         "Objective-C++": 19366,
-        "Python": 38893,
+        "Python": 44077,
         "QML": 18391
       }
     },
@@ -448,9 +448,9 @@
       "default_branch": "main",
       "languages": {
         "C": 729,
-        "C++": 469807,
-        "CMake": 110664,
-        "Python": 156058,
+        "C++": 469269,
+        "CMake": 122168,
+        "Python": 176535,
         "Shell": 628,
         "SystemVerilog": 1853
       }
@@ -504,11 +504,11 @@
       "default_branch": "master",
       "languages": {
         "C": 3567,
-        "C++": 1602663,
-        "CMake": 108966,
+        "C++": 1597266,
+        "CMake": 111341,
         "Java": 56967,
-        "Objective-C++": 31535,
-        "Python": 169847,
+        "Objective-C++": 31749,
+        "Python": 170122,
         "Shell": 1818,
         "Swift": 274871
       }
@@ -712,11 +712,11 @@
       "default_branch": "master",
       "languages": {
         "C": 19565,
-        "C++": 5429219,
-        "CMake": 365771,
+        "C++": 5435962,
+        "CMake": 366201,
         "Java": 49332,
         "Objective-C": 216,
-        "Objective-C++": 139050,
+        "Objective-C++": 143579,
         "Python": 463354,
         "QML": 526120,
         "Shell": 15418,
@@ -810,5 +810,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-24T10:52:25+00:00"
+  "updated_at": "2026-12-25T11:00:37+00:00"
 }
