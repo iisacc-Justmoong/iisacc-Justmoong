@@ -3,35 +3,35 @@
   "scope": "Owned public non-fork repositories, including archived repositories; profile repository excluded.",
   "metric": "GitHub Linguist language bytes on each repository's default branch",
   "deduplication": "Each repository ID once; copied code across distinct repositories is not deduplicated.",
-  "total_bytes": 143601238,
-  "repository_count": 56,
-  "repositories_with_code": 56,
+  "total_bytes": 111082325,
+  "repository_count": 47,
+  "repositories_with_code": 46,
   "languages": {
-    "C++": 109128735,
-    "C": 11077968,
-    "Python": 10757142,
-    "CMake": 4898103,
-    "QML": 2814053,
-    "Objective-C++": 1035216,
-    "Swift": 798287,
-    "PowerShell": 545998,
-    "Shell": 447549,
-    "Makefile": 327366,
-    "TypeScript": 293395,
-    "Java": 198624,
+    "C++": 83016356,
+    "C": 11053122,
+    "Python": 8889891,
+    "CMake": 3649593,
+    "QML": 1401763,
+    "Objective-C++": 763419,
+    "Shell": 365630,
+    "Swift": 297499,
     "C#": 193733,
     "Svelte": 187567,
     "Perl": 164749,
-    "Rust": 148976,
-    "HTML": 142995,
+    "Java": 144258,
+    "Makefile": 143770,
+    "Rust": 140993,
     "CSS": 127611,
-    "JavaScript": 107085,
+    "HTML": 122148,
+    "TypeScript": 106340,
+    "JavaScript": 76682,
     "Roff": 63261,
     "M4": 61714,
+    "PowerShell": 34579,
     "Starlark": 30740,
-    "Objective-C": 12569,
     "TSQL": 10267,
     "Batchfile": 9779,
+    "Objective-C": 9105,
     "GLSL": 6033,
     "BitBake": 2703,
     "sed": 2228,
@@ -42,21 +42,6 @@
     "Dockerfile": 621
   },
   "repositories": [
-    {
-      "id": 1384729592,
-      "name": "iisacc-Justmoong/Alright",
-      "archived": false,
-      "default_branch": "main",
-      "languages": {
-        "C++": 6473,
-        "CMake": 26027,
-        "JavaScript": 3605,
-        "Objective-C": 1409,
-        "Objective-C++": 9533,
-        "Python": 121106,
-        "Swift": 107294
-      }
-    },
     {
       "id": 1255087321,
       "name": "iisacc-Justmoong/AnoPDF",
@@ -79,36 +64,6 @@
       }
     },
     {
-      "id": 1359989997,
-      "name": "iisacc-Justmoong/Congregation",
-      "archived": false,
-      "default_branch": "main",
-      "languages": {
-        "C": 34,
-        "C++": 10108298,
-        "CMake": 462844,
-        "JavaScript": 4490,
-        "PowerShell": 193860,
-        "Python": 834670,
-        "Shell": 4796
-      }
-    },
-    {
-      "id": 1477439815,
-      "name": "iisacc-Justmoong/Daymark",
-      "archived": true,
-      "default_branch": "main",
-      "languages": {
-        "C": 1185,
-        "C++": 1641659,
-        "CMake": 40140,
-        "Objective-C": 1839,
-        "Objective-C++": 21785,
-        "Python": 29270,
-        "Swift": 9701
-      }
-    },
-    {
       "id": 1126124878,
       "name": "iisacc-Justmoong/dotfiles",
       "archived": false,
@@ -116,24 +71,6 @@
       "languages": {
         "Ruby": 1163,
         "Shell": 86436
-      }
-    },
-    {
-      "id": 1356910078,
-      "name": "iisacc-Justmoong/Dreamscapes",
-      "archived": false,
-      "default_branch": "master",
-      "languages": {
-        "C": 3025,
-        "C++": 5968511,
-        "CMake": 208950,
-        "HTML": 774,
-        "Java": 5034,
-        "JavaScript": 18822,
-        "Makefile": 183596,
-        "Objective-C++": 70175,
-        "Python": 281229,
-        "Shell": 5304
       }
     },
     {
@@ -156,7 +93,7 @@
       "default_branch": "main",
       "languages": {
         "C": 167,
-        "C++": 46161,
+        "C++": 48478,
         "CMake": 12097,
         "Python": 14447
       }
@@ -202,6 +139,13 @@
       }
     },
     {
+      "id": 1512262955,
+      "name": "iisacc-Justmoong/iiComputerHistory",
+      "archived": false,
+      "default_branch": "main",
+      "languages": {}
+    },
+    {
       "id": 1483220553,
       "name": "iisacc-Justmoong/iiComputerUse",
       "archived": false,
@@ -245,7 +189,7 @@
       "archived": false,
       "default_branch": "main",
       "languages": {
-        "C++": 180664,
+        "C++": 184470,
         "CMake": 22246,
         "Objective-C++": 56805,
         "Python": 28538
@@ -258,8 +202,8 @@
       "default_branch": "master",
       "languages": {
         "C": 8302,
-        "C++": 1575628,
-        "CMake": 117829,
+        "C++": 1577523,
+        "CMake": 118430,
         "Java": 12735,
         "Objective-C++": 7809,
         "Python": 178388,
@@ -299,13 +243,13 @@
       "default_branch": "main",
       "languages": {
         "C": 10031,
-        "C++": 6156357,
-        "CMake": 197977,
+        "C++": 6186077,
+        "CMake": 198340,
         "GLSL": 6033,
         "Java": 42771,
         "JavaScript": 34853,
         "Objective-C": 7079,
-        "Objective-C++": 449836,
+        "Objective-C++": 453620,
         "Python": 131840,
         "Shell": 654
       }
@@ -341,7 +285,7 @@
       "default_branch": "master",
       "languages": {
         "C": 534,
-        "C++": 1695094,
+        "C++": 1704580,
         "CMake": 180537,
         "Objective-C++": 20779,
         "Python": 3876545,
@@ -355,8 +299,8 @@
       "default_branch": "master",
       "languages": {
         "C": 1448,
-        "C++": 556327,
-        "CMake": 57242,
+        "C++": 566369,
+        "CMake": 57604,
         "Objective-C++": 1700,
         "Python": 156248,
         "Shell": 1844
@@ -369,8 +313,8 @@
       "default_branch": "main",
       "languages": {
         "C": 9669,
-        "C++": 3492211,
-        "CMake": 141251,
+        "C++": 3501498,
+        "CMake": 142226,
         "Python": 563861,
         "QML": 12697,
         "Shell": 2024
@@ -383,8 +327,8 @@
       "default_branch": "main",
       "languages": {
         "C": 320,
-        "C++": 666908,
-        "CMake": 37954,
+        "C++": 674998,
+        "CMake": 38061,
         "Python": 10281,
         "Shell": 1363
       }
@@ -408,8 +352,8 @@
       "default_branch": "main",
       "languages": {
         "C": 8057,
-        "C++": 473569,
-        "CMake": 63423,
+        "C++": 483861,
+        "CMake": 63509,
         "Java": 31785,
         "Objective-C++": 19366,
         "Python": 44077,
@@ -462,8 +406,8 @@
       "default_branch": "master",
       "languages": {
         "C": 6306,
-        "C++": 1426326,
-        "CMake": 107794,
+        "C++": 1468987,
+        "CMake": 108257,
         "HTML": 604,
         "Python": 80842,
         "Shell": 628
@@ -476,8 +420,8 @@
       "default_branch": "master",
       "languages": {
         "C": 47961,
-        "C++": 5744484,
-        "CMake": 251298,
+        "C++": 5747436,
+        "CMake": 251397,
         "Python": 288733,
         "QML": 57,
         "Shell": 11761
@@ -504,8 +448,8 @@
       "default_branch": "master",
       "languages": {
         "C": 3567,
-        "C++": 1597266,
-        "CMake": 111341,
+        "C++": 1610473,
+        "CMake": 111657,
         "Java": 56967,
         "Objective-C++": 31749,
         "Python": 170122,
@@ -520,10 +464,10 @@
       "default_branch": "master",
       "languages": {
         "C": 4767,
-        "C++": 2049441,
-        "CMake": 122973,
-        "Objective-C++": 16005,
-        "Python": 87057,
+        "C++": 2081474,
+        "CMake": 123785,
+        "Objective-C++": 16728,
+        "Python": 87148,
         "Shell": 2145,
         "Swift": 1095
       }
@@ -576,8 +520,8 @@
       "languages": {
         "C": 3478,
         "C#": 1608,
-        "C++": 378986,
-        "CMake": 49261,
+        "C++": 382355,
+        "CMake": 49392,
         "Python": 101315,
         "Shell": 1833
       }
@@ -644,8 +588,8 @@
       "default_branch": "main",
       "languages": {
         "C": 16234,
-        "C++": 6113911,
-        "CMake": 515527,
+        "C++": 6127212,
+        "CMake": 516411,
         "CSS": 47562,
         "HTML": 1349,
         "JavaScript": 27607,
@@ -706,24 +650,6 @@
       }
     },
     {
-      "id": 1359480843,
-      "name": "iisacc-Justmoong/Society",
-      "archived": false,
-      "default_branch": "master",
-      "languages": {
-        "C": 19565,
-        "C++": 5435962,
-        "CMake": 366201,
-        "Java": 49332,
-        "Objective-C": 216,
-        "Objective-C++": 143579,
-        "Python": 463354,
-        "QML": 526120,
-        "Shell": 15418,
-        "Swift": 27964
-      }
-    },
-    {
       "id": 1178422359,
       "name": "iisacc-Justmoong/StoreLinktreeAlternate",
       "archived": true,
@@ -745,70 +671,7 @@
         "CMake": 3121,
         "QML": 17523
       }
-    },
-    {
-      "id": 1357273989,
-      "name": "iisacc-Justmoong/Thinking-Space",
-      "archived": false,
-      "default_branch": "main",
-      "languages": {
-        "C++": 848,
-        "CMake": 10174,
-        "Python": 32508
-      }
-    },
-    {
-      "id": 1096886661,
-      "name": "iisacc-Justmoong/TimeScopes",
-      "archived": false,
-      "default_branch": "main",
-      "languages": {
-        "Python": 4961,
-        "Shell": 3631,
-        "Swift": 355829
-      }
-    },
-    {
-      "id": 1093892725,
-      "name": "iisacc-Justmoong/Vincent",
-      "archived": true,
-      "default_branch": "main",
-      "languages": {
-        "C": 1037,
-        "C++": 1051344,
-        "CMake": 56585,
-        "PowerShell": 317559,
-        "Python": 30658,
-        "QML": 330174,
-        "Shell": 46186
-      }
-    },
-    {
-      "id": 1202650082,
-      "name": "iisacc-Justmoong/webgma",
-      "archived": false,
-      "default_branch": "master",
-      "languages": {
-        "HTML": 20073,
-        "JavaScript": 3486,
-        "TypeScript": 187055
-      }
-    },
-    {
-      "id": 1158441431,
-      "name": "iisacc-Justmoong/WhatSon",
-      "archived": true,
-      "default_branch": "master",
-      "languages": {
-        "C++": 2091742,
-        "CMake": 82788,
-        "Objective-C++": 31232,
-        "Python": 69586,
-        "QML": 555996,
-        "Rust": 7983,
-        "Shell": 6584
-      }
     }
   ],
-  "updated_at": "2026-12-25T11:00:37+00:00"
+  "updated_at": "2026-12-26T10:32:47+00:00"
 }
