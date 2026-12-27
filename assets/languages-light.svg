@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="648" height="276" viewBox="0 0 648 276" role="img" aria-labelledby="title desc">
 <title id="title">Languages in my public repositories</title>
-<desc id="desc">C++ 74.7%; C 10.0%; Python 8.0%; CMake 3.3%; QML 1.3%; Objective-C++ 0.7%; Shell 0.3%; Other 1.7%. By GitHub language bytes; not coding time or proficiency.</desc>
+<desc id="desc">C++ 74.7%; C 9.9%; Python 8.0%; CMake 3.3%; QML 1.3%; Objective-C++ 0.7%; Shell 0.3%; Other 1.7%. By GitHub language bytes; not coding time or proficiency.</desc>
 <rect x="0.5" y="0.5" width="647" height="275" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
 <text x="32" y="43" fill="#1f2328" font-size="24" font-weight="600">Languages</text>
 <text x="32" y="66" fill="#59636e" font-size="13">Public repositories · code size</text>
 <defs><clipPath id="bar"><rect x="32" y="86" width="584" height="16" rx="5"/></clipPath></defs>
 <g clip-path="url(#bar)">
-<rect x="32.000000" y="86" width="436.447040" height="16" fill="#f34b7d"/>
-<rect x="468.447040" y="86" width="58.110264" height="16" fill="#555555"/>
-<rect x="526.557304" y="86" width="46.737376" height="16" fill="#3572A5"/>
-<rect x="573.294679" y="86" width="19.187232" height="16" fill="#DA3434"/>
-<rect x="592.481911" y="86" width="7.369576" height="16" fill="#44a51c"/>
-<rect x="599.851487" y="86" width="4.013570" height="16" fill="#6866fb"/>
-<rect x="603.865057" y="86" width="1.922249" height="16" fill="#89e051"/>
-<rect x="605.787306" y="86" width="10.212694" height="16" fill="#8b949e"/>
+<rect x="32.000000" y="86" width="436.506827" height="16" fill="#f34b7d"/>
+<rect x="468.506827" y="86" width="58.048648" height="16" fill="#555555"/>
+<rect x="526.555475" y="86" width="46.757092" height="16" fill="#3572A5"/>
+<rect x="573.312567" y="86" width="19.193985" height="16" fill="#DA3434"/>
+<rect x="592.506552" y="86" width="7.360500" height="16" fill="#44a51c"/>
+<rect x="599.867052" y="86" width="4.008197" height="16" fill="#6866fb"/>
+<rect x="603.875249" y="86" width="1.919882" height="16" fill="#89e051"/>
+<rect x="605.795131" y="86" width="10.204869" height="16" fill="#8b949e"/>
 </g>
 <circle cx="37" cy="128" r="5" fill="#f34b7d" stroke="#59636e" stroke-width="0.5"/>
 <text x="51" y="133" fill="#1f2328" font-size="15" font-weight="600">C++ <tspan fill="#59636e" font-weight="400">74.7%</tspan></text>
 <circle cx="329" cy="128" r="5" fill="#555555" stroke="#59636e" stroke-width="0.5"/>
-<text x="343" y="133" fill="#1f2328" font-size="15" font-weight="600">C <tspan fill="#59636e" font-weight="400">10.0%</tspan></text>
+<text x="343" y="133" fill="#1f2328" font-size="15" font-weight="600">C <tspan fill="#59636e" font-weight="400">9.9%</tspan></text>
 <circle cx="37" cy="158" r="5" fill="#3572A5" stroke="#59636e" stroke-width="0.5"/>
 <text x="51" y="163" fill="#1f2328" font-size="15" font-weight="600">Python <tspan fill="#59636e" font-weight="400">8.0%</tspan></text>
 <circle cx="329" cy="158" r="5" fill="#DA3434" stroke="#59636e" stroke-width="0.5"/>
@@ -32,5 +32,5 @@
 <text x="51" y="223" fill="#1f2328" font-size="15" font-weight="600">Shell <tspan fill="#59636e" font-weight="400">0.3%</tspan></text>
 <circle cx="329" cy="218" r="5" fill="#8b949e" stroke="#59636e" stroke-width="0.5"/>
 <text x="343" y="223" fill="#1f2328" font-size="15" font-weight="600">Other <tspan fill="#59636e" font-weight="400">1.7%</tspan></text>
-<text x="32" y="256" fill="#59636e" font-size="12">47 repositories · 33 languages · updated 2026-12-26</text>
+<text x="32" y="256" fill="#59636e" font-size="12">47 repositories · 33 languages · updated 2026-12-27</text>
 </g></svg>
