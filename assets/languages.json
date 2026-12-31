@@ -3,17 +3,17 @@
   "scope": "Owned public non-fork repositories, including archived repositories; profile repository excluded.",
   "metric": "GitHub Linguist language bytes on each repository's default branch",
   "deduplication": "Each repository ID once; copied code across distinct repositories is not deduplicated.",
-  "total_bytes": 111654631,
+  "total_bytes": 112076515,
   "repository_count": 47,
   "repositories_with_code": 46,
   "languages": {
-    "C++": 83449542,
-    "C": 11055817,
-    "Python": 8923967,
-    "CMake": 3748592,
+    "C++": 83728596,
+    "C": 11056516,
+    "Python": 8946346,
+    "CMake": 3868864,
     "QML": 1401763,
     "Objective-C++": 765864,
-    "Shell": 365630,
+    "Shell": 365110,
     "Swift": 297499,
     "C#": 193733,
     "Svelte": 187605,
@@ -202,8 +202,8 @@
       "default_branch": "master",
       "languages": {
         "C": 8302,
-        "C++": 1640659,
-        "CMake": 187318,
+        "C++": 1703136,
+        "CMake": 254640,
         "Java": 12735,
         "Objective-C++": 7809,
         "Python": 180783,
@@ -285,7 +285,7 @@
       "default_branch": "master",
       "languages": {
         "C": 1335,
-        "C++": 1923021,
+        "C++": 1930148,
         "CMake": 193032,
         "Objective-C++": 23306,
         "Python": 3886641,
@@ -312,12 +312,12 @@
       "archived": false,
       "default_branch": "main",
       "languages": {
-        "C": 9669,
-        "C++": 3501498,
-        "CMake": 142226,
-        "Python": 563861,
+        "C": 9719,
+        "C++": 3679246,
+        "CMake": 154851,
+        "Python": 586240,
         "QML": 12697,
-        "Shell": 2024
+        "Shell": 1504
       }
     },
     {
@@ -351,9 +351,9 @@
       "archived": false,
       "default_branch": "main",
       "languages": {
-        "C": 8057,
-        "C++": 491641,
-        "CMake": 64032,
+        "C": 8706,
+        "C++": 523343,
+        "CMake": 104357,
         "Java": 31785,
         "Objective-C++": 19366,
         "Python": 45019,
@@ -673,5 +673,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-30T11:11:47+00:00"
+  "updated_at": "2026-12-31T11:29:40+00:00"
 }
