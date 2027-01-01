@@ -9,12 +9,12 @@ I'm Justmoong, building iisacc: an independent software ecosystem for creating, 
 | Product | Focus |
 | :--- | :--- |
 | **Society** | A shared workspace for files, models, connected devices, and creative applications. |
-| **Dreamscapes** | AI-assisted image and video creation, generation review, and creative workflows. |
+| [**Dreamscapes**](https://iisacc.com/AllProducts/Dreamscapes?utm_source=github&utm_medium=profile_readme&utm_campaign=dreamscapes) | Local AI image generation and layer editing on Windows and macOS, using a model you add yourself. [Get Dreamscapes](https://iisacc.com/AllProducts/Dreamscapes?utm_source=github&utm_medium=profile_readme&utm_campaign=dreamscapes) |
 | **Congregation** | A native canvas editor for drawing, painting, layers, and visual composition. |
 | **Alright** | A macOS Finder utility for creating documents directly from the context menu. |
 | **Time Scopes** | An iOS app bringing together time visualization, calendar events, Screen Time, and journaling. |
 
-Society and Dreamscapes are in development. Time Scopes has been released on the App Store and made free. Availability and platform support differ by product.
+Society is in development. Dreamscapes Beta is available for Windows and macOS through the Society app, licensed at US$100 per year or US$200 lifetime, with a 30-day trial. Time Scopes has been released on the App Store and made free. Availability and platform support differ by product.
 
 **Early-stage:** Thinking Space — an application scaffold under development.
 
