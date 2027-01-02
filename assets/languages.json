@@ -3,14 +3,14 @@
   "scope": "Owned public non-fork repositories, including archived repositories; profile repository excluded.",
   "metric": "GitHub Linguist language bytes on each repository's default branch",
   "deduplication": "Each repository ID once; copied code across distinct repositories is not deduplicated.",
-  "total_bytes": 112477468,
+  "total_bytes": 112696948,
   "repository_count": 47,
   "repositories_with_code": 46,
   "languages": {
-    "C++": 84176262,
-    "C": 11051463,
-    "Python": 8977705,
-    "CMake": 3835824,
+    "C++": 84376931,
+    "C": 11051678,
+    "Python": 8980151,
+    "CMake": 3851974,
     "QML": 1389066,
     "Objective-C++": 768559,
     "Shell": 330960,
@@ -203,9 +203,9 @@
       "archived": false,
       "default_branch": "master",
       "languages": {
-        "C": 8302,
-        "C++": 1791433,
-        "CMake": 300965,
+        "C": 8517,
+        "C++": 1808079,
+        "CMake": 302496,
         "Java": 12735,
         "Objective-C++": 7809,
         "Python": 181334,
@@ -246,8 +246,8 @@
       "default_branch": "main",
       "languages": {
         "C": 10031,
-        "C++": 6197068,
-        "CMake": 198476,
+        "C++": 6234681,
+        "CMake": 199103,
         "GLSL": 6033,
         "Java": 42771,
         "JavaScript": 34853,
@@ -288,10 +288,10 @@
       "default_branch": "master",
       "languages": {
         "C": 1335,
-        "C++": 2051163,
-        "CMake": 203879,
+        "C++": 2088656,
+        "CMake": 217470,
         "Objective-C++": 23306,
-        "Python": 3894820,
+        "Python": 3896063,
         "Shell": 7012
       }
     },
@@ -467,10 +467,10 @@
       "default_branch": "master",
       "languages": {
         "C": 4767,
-        "C++": 2176712,
-        "CMake": 127151,
+        "C++": 2274073,
+        "CMake": 127552,
         "Objective-C++": 16646,
-        "Python": 95479,
+        "Python": 96376,
         "Shell": 424,
         "Swift": 1095
       }
@@ -497,9 +497,9 @@
       "default_branch": "main",
       "languages": {
         "C": 6580,
-        "C++": 615363,
+        "C++": 622455,
         "CMake": 52247,
-        "Python": 84264,
+        "Python": 84570,
         "Shell": 668
       }
     },
@@ -592,7 +592,7 @@
       "default_branch": "main",
       "languages": {
         "C": 16234,
-        "C++": 6132811,
+        "C++": 6137275,
         "CMake": 516451,
         "CSS": 49482,
         "HTML": 1349,
@@ -677,5 +677,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-01T11:45:08+00:00"
+  "updated_at": "2027-01-02T10:45:37+00:00"
 }
